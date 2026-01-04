@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+         .btn-grad {background-image: linear-gradient(to right, #3D7EAA 0%, #FFE47A  51%, #3D7EAA  100%)}
+         .btn-grad {
+            margin: 10px;
+            padding: 15px 45px;
+            text-align: center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;            
+            box-shadow: 0 0 20px #eee;
+            border-radius: 10px;
+            display: block;
+          }
+
+          .btn-grad:hover {
+            background-position: right center; /* change the direction of the change here */
+            color: #fff;
+            text-decoration: none;
+          }
+         
+    </style>
+</head>
+<body>
+    <div>
+        <form>
+           <label> usernsme:</label>
+           <input type="text"placeholder="Enter your Usrename..">
+           <br>
+           <label> password:</label>
+           <input type="text" placeholder="Enter Your Password.."><br>
+           <button onclick="login()" class="btn-grad">Login</button>
+
+        </form>
+    </div>
+    <ol>
+        <li>apple</li>
+        <li>banana</li>
+        <li>mango</li>
+    </ol>
+    <ul>
+        <li>apple</li>
+        <li>banana</li>
+        <li>mango</li>
+    </ul>
+
+</body>
+<script>
+
+    function login(event) { 
+        
+        event.preventDefault()
+    }
+
+    const usernsme =document.getElementById('username').vlaue;
+    const password =document.getElementById('password').vlaue;
+
+
+    const data = {usernsme }
+</script>
+</html>
